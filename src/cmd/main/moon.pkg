@@ -1,0 +1,6 @@
+import {
+  "lingyunsheng778/reportguard" @guard,
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")

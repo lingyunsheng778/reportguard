@@ -1,0 +1,4 @@
+MoonBit 0.1.20261218
+Unit tests: 9 passed, 0 failed
+Native CLI build: successful
+Synthetic input smoke tests: ready=0; incomplete=1; invalid=2

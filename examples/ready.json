@@ -1,0 +1,1 @@
+{"scope_confirmed":true,"human_verified":true,"ai_disclosed":true,"data_redacted":true,"title":"Synthetic dependency maintenance example","affected_version":"1.0.0","impact_summary":"Maintenance and support risk","remedy":"Upgrade the outdated dependency","evidence_count":2}
