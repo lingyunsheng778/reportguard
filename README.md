@@ -11,7 +11,10 @@ moon test
 moon build --target native
 moon run --target native src/cmd/main -- "$(cat examples/ready.json)"
 moon run --target native src/cmd/main -- "$(cat examples/incomplete.json)"
+moon run --target native src/cmd/main -- '{'
 ```
+
+The three demo inputs return exit codes 0, 1 and 2 respectively. For the incomplete example, expect warnings for unconfirmed scope, human verification and redaction, missing version/remediation, and no declared evidence. The malformed example is rejected without echoing the input. All inputs are synthetic.
 
 The native CLI accepts one redacted JSON metadata argument. Never pass secrets, personal information, raw requests, responses, exploit payloads, or confidential project data; command arguments may be visible in process listings or shell history. Use the library in a local application if command arguments are inappropriate.
 
@@ -23,4 +26,6 @@ Required booleans: `scope_confirmed`, `human_verified`, `ai_disclosed` (AI usage
 
 ## Project status
 
-This is an initial local prototype, prepared with ChatGPT assistance. It is not yet a contest submission. No repository has been published, no participant registered, no sponsor acceptance or payment has been obtained. Before submission, confirm the contest's current registration and acceptance dates, uniqueness of the topic, disclosure requirements, participant eligibility, license, and required public development history. Do not publish private security material.
+ReportGuard is a public, MIT-licensed prototype developed with ChatGPT assistance. Its core logic validates declared report metadata without making network calls or asserting that a vulnerability exists. The repository includes synthetic examples and documented local verification results; it does not establish any contest application, acceptance decision or payment.
+
+Please do not publish private security material when contributing to this project.
